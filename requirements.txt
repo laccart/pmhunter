@@ -1,0 +1,8 @@
+# required
+requests>=2.28
+
+# recommended: much better handler extraction from minified bundles
+jsbeautifier>=1.14
+
+# required for --confirm / --dynamic (then: python -m playwright install chromium)
+playwright>=1.40
